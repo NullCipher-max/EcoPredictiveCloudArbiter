@@ -3,7 +3,6 @@ import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_squared_error
 import matplotlib.pyplot as plt
-
 def generate_carbon_data(days=60):
     """
     Generates hourly synthetic carbon intensity (gCO2/kWh).
